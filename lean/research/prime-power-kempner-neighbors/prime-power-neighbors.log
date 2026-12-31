@@ -1,0 +1,4 @@
+'KempnerPower.critical_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempnerPower.upper_neighbor_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempnerPower.lower_neighbor_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay passed
